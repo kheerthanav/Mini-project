@@ -1,0 +1,7 @@
+{
+  "name": "AI Object Measurer",
+  "description": "An application that uses your webcam and AI to estimate the length of real-world objects in centimeters without needing a reference object.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
